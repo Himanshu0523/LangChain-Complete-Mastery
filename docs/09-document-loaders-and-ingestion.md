@@ -449,19 +449,25 @@ Common packages include:
 
 A loader may live in `langchain-community` or another integration package rather than the core package.
 
-Always check the loader's current installation instructions and import path.
+> **Maintenance status (updated 2027):** The `langchain-community` repository was formally sunset in May 2026 and archived in June 2026. It is no longer an actively maintained destination for new integrations or feature development. Prefer a dedicated, actively maintained integration package when one exists. Some older loaders may still only be available through `langchain-community`; treat those as compatibility dependencies, pin and test them, and check whether the source has a supported alternative before adopting them in a new production system. Do not assume every community loader has a one-to-one replacement.
+
+Always check the loader's current installation instructions, package maintenance status, and import path.
 
 ---
 
 # 5. Installing Document Loader Dependencies
 
-Install the core and commonly used community integrations:
+Install only the packages required by the integrations you actually use. Prefer dedicated integration packages where available; install `langchain-community` only when the selected legacy/community loader still requires it.
 
 ```bash
-pip install -U langchain langchain-core langchain-community
+# Core framework
+pip install -U langchain langchain-core
+
+# Add langchain-community only for loaders that still require it
+pip install -U langchain-community
 ```
 
-Additional packages depend on the source format.
+Additional packages depend on the source format. Check the individual integration's current documentation before choosing its package and import path.
 
 Examples:
 
@@ -1484,7 +1490,7 @@ from langchain_community.document_loaders import WebBaseLoader
 
 async def load_page(url):
     loader = WebBaseLoader(web_paths=(url,))
-    return await loader.aload()
+    return [doc async for doc in loader.alazy_load()]
 
 
 async def main():
