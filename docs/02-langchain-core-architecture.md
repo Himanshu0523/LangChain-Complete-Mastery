@@ -1928,7 +1928,7 @@ Use:
 from langchain_anthropic import ChatAnthropic
 
 model = ChatAnthropic(
-    model="claude-sonnet-5-5",
+    model="claude-sonnet-5-6",
     temperature=0
 )
 ```
