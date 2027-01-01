@@ -2622,7 +2622,7 @@ Older examples may heavily rely on classes such as:
 > **v1 compatibility note:** `LLMChain` is a legacy API. In LangChain v1, it is not imported from `langchain.chains`; install `langchain-classic` and import it from `langchain_classic.chains` when maintaining an older application. For new code, prefer Runnable composition.
 
 ```python
-from langchain.chains import LLMChain
+from langchain_classic.chains import LLMChain
 ```
 
 These patterns are associated with older LangChain APIs and are retained in the legacy ecosystem.
@@ -2636,7 +2636,7 @@ Older examples may use:
 > **v1 compatibility note:** `initialize_agent` is part of the legacy agent API and is not imported from `langchain.agents` in v1. Use the corresponding compatibility API from `langchain_classic` only when maintaining legacy code; use `create_agent` for new high-level agents.
 
 ```python
-from langchain.agents import initialize_agent
+from langchain_classic.agents import initialize_agent
 ```
 
 or older agent constructors and executor patterns.
