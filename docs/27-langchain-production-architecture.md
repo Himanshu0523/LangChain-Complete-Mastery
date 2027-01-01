@@ -1343,7 +1343,7 @@ primary = ChatOpenAI(
 )
 
 fallback = ChatAnthropic(
-    model="claude-sonnet-5-5",
+    model="claude-sonnet-5-6",
     timeout=20,
 )
 
