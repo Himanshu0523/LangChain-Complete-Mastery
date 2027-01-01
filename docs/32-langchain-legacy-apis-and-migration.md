@@ -2020,18 +2020,18 @@ This particularly affects custom chat model implementations.
 
 ### Earlier conceptual signature
 
-```python
-def bind_tools(...):
-    ...
-    # Runnable[..., BaseMessage]
+The following is pseudocode illustrating the return-type distinction; it is not a complete implementation:
+
+```text
+bind_tools(...) -> Runnable[..., BaseMessage]
 ```
 
 ### Modern signature
 
-```python
-def bind_tools(...):
-    ...
-    # Runnable[..., AIMessage]
+The following is also pseudocode, not a copy-ready method implementation:
+
+```text
+bind_tools(...) -> Runnable[..., AIMessage]
 ```
 
 When implementing custom chat models:
