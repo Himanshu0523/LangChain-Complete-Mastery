@@ -2619,6 +2619,8 @@ LangChain has evolved significantly. Older tutorials may use APIs that are no lo
 
 Older examples may heavily rely on classes such as:
 
+> **v1 compatibility note:** `LLMChain` is a legacy API. In LangChain v1, it is not imported from `langchain.chains`; install `langchain-classic` and import it from `langchain_classic.chains` when maintaining an older application. For new code, prefer Runnable composition.
+
 ```python
 from langchain.chains import LLMChain
 ```
@@ -2630,6 +2632,8 @@ For new v1.x learning, understand Runnable composition and modern application AP
 ## 26.2 Legacy agent APIs
 
 Older examples may use:
+
+> **v1 compatibility note:** `initialize_agent` is part of the legacy agent API and is not imported from `langchain.agents` in v1. Use the corresponding compatibility API from `langchain_classic` only when maintaining legacy code; use `create_agent` for new high-level agents.
 
 ```python
 from langchain.agents import initialize_agent
