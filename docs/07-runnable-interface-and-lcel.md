@@ -479,7 +479,7 @@ Event streaming helps identify the stage responsible for latency, failures, or u
 
 It uses the pipe operator:
 
-```python
+```text
 |
 ```
 
