@@ -246,8 +246,8 @@ Older LangChain applications may use APIs such as:
 > **v1 compatibility note:** `RetrievalQA` and `LLMChain` are legacy APIs. They are not imported from `langchain.chains` in LangChain v1. For maintenance, install `langchain-classic` and use `langchain_classic.chains`; for new applications, prefer explicit Runnable composition and current RAG patterns.
 
 ```python
-from langchain.chains import RetrievalQA
-from langchain.chains import LLMChain
+from langchain_classic.chains import RetrievalQA
+from langchain_classic.chains import LLMChain
 ```
 
 These patterns belong to the legacy API ecosystem. In modern applications, prefer explicit Runnable composition and current documented interfaces.
