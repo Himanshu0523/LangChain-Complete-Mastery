@@ -285,7 +285,7 @@ print(result)
 
 Expected type:
 
-```python
+```text
 <class 'str'>
 ```
 
