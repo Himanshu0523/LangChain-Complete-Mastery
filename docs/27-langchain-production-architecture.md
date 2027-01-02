@@ -1343,7 +1343,7 @@ primary = ChatOpenAI(
 )
 
 fallback = ChatAnthropic(
-    model="claude-sonnet-5-6",
+    model="claude-sonnet-5-6"  # Verify provider model availability before deployment,
     timeout=20,
 )
 
@@ -3624,3 +3624,8 @@ The strongest architecture combines:
 8. **CI/CD and operational controls** for reliable deployment.
 
 The goal is not to make an agent autonomous at all costs. The goal is to make an AI-powered application predictable, secure, observable, recoverable, and economically sustainable.
+
+
+## Model lifecycle reference
+
+> **Model lifecycle (January 2027):** The example uses Anthropic's Claude Sonnet 5.6 API alias (`claude-sonnet-5-6`). Model aliases and retirement schedules change; check [Anthropic's current model overview](https://platform.claude.com/docs/en/models/overview) and [model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) before deploying.
