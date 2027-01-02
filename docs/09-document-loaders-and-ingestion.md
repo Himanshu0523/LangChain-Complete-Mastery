@@ -449,7 +449,7 @@ Common packages include:
 
 A loader may live in `langchain-community` or another integration package rather than the core package.
 
-> **Maintenance status (updated 2027):** The `langchain-community` repository was formally sunset in May 2026 and archived in June 2026. It is no longer an actively maintained destination for new integrations or feature development. Prefer a dedicated, actively maintained integration package when one exists. Some older loaders may still only be available through `langchain-community`; treat those as compatibility dependencies, pin and test them, and check whether the source has a supported alternative before adopting them in a new production system. Do not assume every community loader has a one-to-one replacement.
+> **Maintenance status (updated 2027):** The `langchain-community` repository was sunset in May 2026 and is now archived read-only. It is no longer an actively maintained destination for new integrations or feature development. Prefer a dedicated, actively maintained integration package when one exists. Some older loaders may still only be available through `langchain-community`; treat those as compatibility dependencies, pin and test them, and check whether the source has a supported alternative before adopting them in a new production system. Do not assume every community loader has a one-to-one replacement.
 
 Always check the loader's current installation instructions, package maintenance status, and import path.
 
