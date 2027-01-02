@@ -2,7 +2,7 @@
 
 # 32 — LangChain Legacy APIs and Migration
 
-> **Integration lifecycle warning (2027):** The official `langchain-community` repository was sunset on May 22, 2026 and archived read-only on June 19, 2026. Treat its integrations as legacy compatibility components, not as the default for new production systems. Prefer dedicated provider/partner packages listed in the [official integration catalog](https://docs.langchain.com/oss/python/integrations/providers/overview). Where no maintained replacement exists, isolate the dependency behind an application-owned adapter, pin its version, assess security and maintenance risk, and test it explicitly. Do not assume every community integration has a direct replacement.
+> **Integration lifecycle warning (2027):** The official `langchain-community` repository was sunset on May 22, 2026 and is now archived read-only. Treat its integrations as legacy compatibility components, not as the default for new production systems. Prefer dedicated provider/partner packages listed in the [official integration catalog](https://docs.langchain.com/oss/python/integrations/providers/overview). Where no maintained replacement exists, isolate the dependency behind an application-owned adapter, pin its version, assess security and maintenance risk, and test it explicitly. Do not assume every community integration has a direct replacement.
 
 
 > **Objective:** Understand legacy LangChain APIs, identify deprecated patterns, migrate existing applications to LangChain v1.x, and maintain backward compatibility without carrying unnecessary technical debt into new development.
