@@ -1928,7 +1928,7 @@ Use:
 from langchain_anthropic import ChatAnthropic
 
 model = ChatAnthropic(
-    model="claude-sonnet-5-6",
+    model="claude-sonnet-5-6"  # Verify provider model availability before deployment,
     temperature=0
 )
 ```
@@ -3057,3 +3057,8 @@ Use these official resources to verify architecture, APIs, and version-specific 
 **Version policy:** This chapter targets LangChain v1.x. Public interfaces and package boundaries can evolve. Verify exact class names, method signatures, and integration behavior against the documentation for the versions installed in your project.
 
 **Repository path:** `docs/02-langchain-core-architecture.md`
+
+
+## Model lifecycle reference
+
+> **Model lifecycle (January 2027):** The example uses Anthropic's Claude Sonnet 5.6 API alias (`claude-sonnet-5-6`). Model aliases and retirement schedules change; check [Anthropic's current model overview](https://platform.claude.com/docs/en/models/overview) and [model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) before deploying.
