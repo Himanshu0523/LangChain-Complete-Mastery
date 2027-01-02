@@ -5,6 +5,7 @@
 > **Integration lifecycle warning (2027):** The official `langchain-community` repository was sunset on May 22, 2026 and archived read-only on June 19, 2026. Treat its integrations as legacy compatibility components, not as the default for new production systems. Prefer dedicated provider/partner packages listed in the [official integration catalog](https://docs.langchain.com/oss/python/integrations/providers/overview). Where no maintained replacement exists, isolate the dependency behind an application-owned adapter, pin its version, assess security and maintenance risk, and test it explicitly. Do not assume every community integration has a direct replacement.
 
 
+
 ## 1. Introduction
 
 Embeddings and vector stores are fundamental components of modern LangChain applications, especially Retrieval-Augmented Generation (RAG), semantic search, recommendation systems, document discovery, and knowledge assistants.
