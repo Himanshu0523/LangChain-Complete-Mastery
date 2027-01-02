@@ -2031,7 +2031,7 @@ Dictionary formats should follow the supported message schema and provider compa
 LangChain message utilities include functions for converting messages into string representations.
 
 ```python
-from langchain_core.messages import get_buffer_string
+from langchain_core.messages import AIMessage, HumanMessage, get_buffer_string
 
 messages = [
     HumanMessage("What is RAG?"),
